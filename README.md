@@ -4,7 +4,7 @@ A desktop app for capturing ideas in your own words, linking them to the concept
 
 This page only hosts the installers. The app is free to use.
 
-![Thought Drop Studio: the Home screen, with the review queue and ideas that might connect](screenshots/home.webp)
+![Thought Drop Studio: the Home screen, with a look back at your week and the review queue](screenshots/home.webp)
 
 ## Download
 
@@ -52,19 +52,36 @@ The app isn't signed with an Apple or Microsoft developer certificate, so your c
 
 ## First launch
 
-1. Choose a folder for your notes (for example `Documents/ThoughtDrop`) and click **Create new vault here**. If you already use Obsidian, you can open an existing vault instead.
-2. Capture your first idea with **New drop**, or press `Cmd+Shift+Space` (Mac) / `Ctrl+Shift+Space` (Windows, Linux) from any app while Thought Drop Studio is running.
+1. Not sure yet? Click **Explore a sample** to look around a vault that's already filled in. It's a copy, so change anything.
+2. When you're ready, choose a folder for your notes (for example `Documents/ThoughtDrop`) and click **Create new vault here**. If you already use Obsidian, you can open an existing vault instead.
+3. Home shows a short **Get started** list. Capture your first idea in the box on Home, or press `Cmd+Shift+Space` (Mac) / `Ctrl+Shift+Space` (Windows, Linux) from any app while Thought Drop Studio is running.
+4. Have notes elsewhere? **File → Import Notes…** brings in a folder of Markdown or text files, such as a Bear or Apple Notes export. You choose what each note becomes before anything is saved, and **Undo import** takes it all back.
+
+## Catch ideas anywhere
+
+- **From your phone** — anything saved as a text file into your vault's `inbox` folder becomes an idea, word for word. In **Settings → General → Capture from your phone** you can also pick a synced folder (such as iCloud Drive), and there's a two-minute recipe for an iPhone Shortcut. The app needs to be running on your computer to pick files up; files that arrive while it's closed are taken when it opens.
+- **From a web page** — in **Settings → General → Clip web pages**, drag the **Clip to Thought Drop** button to your browser's bookmarks bar. Highlight a passage on a page and click the bookmark: the first time, your browser asks whether to open Thought Drop Studio (allow it). You check the title, author and year, and the page is saved as a source with your highlight quoted word for word.
+
+Home also shows **themes**, the ideas you keep coming back to, and once a week a short **look back** at your week.
 
 ## Using AI (optional)
 
-The app works without any AI. To use the AI features, choose one in **Settings → How to use Claude**:
+The app works without any AI. To use the AI features, open **Settings → AI setup**. It shows what's ready and what's missing, with the exact steps for your computer:
 
-- **Your Claude subscription** (Pro or Max) — install Claude Code (`npm install -g @anthropic-ai/claude-code`, which needs [Node.js](https://nodejs.org)), run `claude` once in a terminal and sign in, then check that Settings says **Ready**.
-- **An Anthropic API key** — paste your own key in Settings. Usage is billed to your API account.
+- **Your Claude subscription** (Pro, Max, Team or Enterprise; the free plan doesn't include Claude Code) — install Claude Code. On a Mac or Linux, run this in Terminal:
+  ```
+  curl -fsSL https://claude.ai/install.sh | bash
+  ```
+  On Windows, run this in PowerShell:
+  ```
+  irm https://claude.ai/install.ps1 | iex
+  ```
+  Then run `claude` once, sign in in the browser, and click **Re-check** in Settings.
+- **An Anthropic API key** — paste your own key in Settings and click **Test the key**. Usage is billed to your API account.
 - **Offline, with no account** — install [Ollama](https://ollama.com), then use **Settings → Local model** to download a model with one click.
 
 Everything stays on your computer except what you send to Claude when you use those features.
 
 ## Updates
 
-New versions appear on the [releases page](https://github.com/lostobserver/thought-drop-releases/releases). Download the new installer and install it over the old one; your notes and settings are kept.
+The app tells you when a new version is out (you can turn this off in Settings → General). New versions appear on the [releases page](https://github.com/lostobserver/thought-drop-releases/releases). Download the new installer and install it over the old one; your notes and settings are kept.
