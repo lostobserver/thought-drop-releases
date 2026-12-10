@@ -4,6 +4,8 @@ A desktop app for capturing ideas in your own words, linking them to the concept
 
 This page only hosts the installers. The app is free to use.
 
+![Thought Drop Studio: the Home screen, with the review queue and ideas that might connect](screenshots/home.webp)
+
 ## Download
 
 **[Download the latest version →](https://github.com/lostobserver/thought-drop-releases/releases/latest)**
@@ -18,6 +20,14 @@ Under **Assets**, pick the file for your computer:
 | Linux (64-bit) | `…-linux-x86_64.AppImage` |
 
 Not sure which Mac you have? Apple menu → **About This Mac**: if it says *Chip: Apple M…*, use `mac-arm64`; if it says *Processor: Intel*, use `mac-x64`.
+
+## A look around
+
+| | |
+|---|---|
+| ![A note with its links and suggested connections](screenshots/note.webp)<br>**Notes** show what links to them, what they link to, and ideas that might connect but aren't linked yet. | ![An argument map on a canvas](screenshots/canvas.webp)<br>**Canvas**: lay out an argument with your notes as cards, then ask, branch or research from any card. |
+| ![The graph of ideas, concepts and sources](screenshots/graph.webp)<br>**Graph** of your ideas, the concepts behind them and their sources. | ![The same links as a tree](screenshots/tree.webp)<br>**Tree view**: follow the links out from any note. |
+| ![A review asking you to remember before showing the note](screenshots/review.webp)<br>**Review**: ideas come back at growing intervals; you try to remember first, then look. | ![The quick capture window](screenshots/quick-capture.webp)<br>**Quick capture** from any app with a shortcut: type, Enter, done. |
 
 ## Install
 
