@@ -64,6 +64,12 @@ The app isn't signed with an Apple or Microsoft developer certificate, so your c
 
 Home also shows **themes**, the ideas you keep coming back to, and once a week a short **look back** at your week.
 
+## Write from your ideas
+
+**Draft from ideas** turns a set of your ideas into an outline, then a first draft. Start from a theme on Home (**Draft from these**), from a search, from a canvas, or from the command palette (`Cmd/Ctrl+P`, then *Draft from ideas*). The AI suggests headings and an order, which you can change; in the first draft it only writes short linking paragraphs, and your ideas appear as quotes in your exact words, each checked against the original. Save the draft as a note, or export it as Markdown or PDF. It needs AI set up (below); without AI you still get an outline in date order.
+
+Want to try something experimental? **Settings → General → Labs → Tensions** looks for pairs of your notes that may disagree. Before it starts it tells you how many pairs it will check and what that costs.
+
 ## Using AI (optional)
 
 The app works without any AI. To use the AI features, open **Settings → AI setup**. It shows what's ready and what's missing, with the exact steps for your computer:
