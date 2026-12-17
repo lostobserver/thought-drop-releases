@@ -4,7 +4,7 @@ A desktop app for capturing ideas in your own words, linking them to the concept
 
 This page only hosts the installers. The app is free to use.
 
-![Thought Drop Studio: the Home screen, with a look back at your week and the review queue](screenshots/home.webp)
+![Thought Drop Studio: the Home screen, with a quick drop box, the review queue and two things worth a look](screenshots/home.webp)
 
 ## Download
 
@@ -26,8 +26,8 @@ Not sure which Mac you have? Apple menu → **About This Mac**: if it says *Chip
 | | |
 |---|---|
 | ![A note with its links and suggested connections](screenshots/note.webp)<br>**Notes** show what links to them, what they link to, and ideas that might connect but aren't linked yet. | ![An argument map on a canvas](screenshots/canvas.webp)<br>**Canvas**: lay out an argument with your notes as cards, then ask, branch or research from any card. |
-| ![The graph of ideas, concepts and sources](screenshots/graph.webp)<br>**Graph** of your ideas, the concepts behind them and their sources. | ![The same links as a tree](screenshots/tree.webp)<br>**Tree view**: follow the links out from any note. |
-| ![A review asking you to remember before showing the note](screenshots/review.webp)<br>**Review**: ideas come back at growing intervals; you try to remember first, then look. | ![The quick capture window](screenshots/quick-capture.webp)<br>**Quick capture** from any app with a shortcut: type, Enter, done. |
+| ![The graph of ideas, concepts and sources](screenshots/graph.webp)<br>**Graph** of your drops, the concepts behind them and their sources. | ![The same links as a tree](screenshots/tree.webp)<br>**Tree view**: follow the links out from any note. |
+| ![A review asking you to remember before showing the drop](screenshots/review.webp)<br>**Review**: drops come back at growing intervals; you try to remember first, then look. | ![The quick capture window](screenshots/quick-capture.webp)<br>**Quick capture** from any app with a shortcut: type, Enter, done. |
 
 ## Install
 
@@ -59,16 +59,16 @@ The app isn't signed with an Apple or Microsoft developer certificate, so your c
 
 ## Catch ideas anywhere
 
-- **From your phone** — anything saved as a text file into your vault's `inbox` folder becomes an idea, word for word. In **Settings → General → Capture from your phone** you can also pick a synced folder (such as iCloud Drive), and there's a two-minute recipe for an iPhone Shortcut. The app needs to be running on your computer to pick files up; files that arrive while it's closed are taken when it opens.
-- **From a web page** — in **Settings → General → Clip web pages**, drag the **Clip to Thought Drop** button to your browser's bookmarks bar. Highlight a passage on a page and click the bookmark: the first time, your browser asks whether to open Thought Drop Studio (allow it). You check the title, author and year, and the page is saved as a source with your highlight quoted word for word.
+- **From your phone** — anything saved as a text file into your vault's `inbox` folder becomes a drop, word for word. In **Settings → Capture → Capture from your phone** you can also pick a synced folder (such as iCloud Drive), and there's a two-minute recipe for an iPhone Shortcut. The app needs to be running on your computer to pick files up; files that arrive while it's closed are taken when it opens.
+- **From a web page** — in **Settings → Capture → Clip web pages**, drag the **Clip to Thought Drop** button to your browser's bookmarks bar. Highlight a passage on a page and click the bookmark: the first time, your browser asks whether to open Thought Drop Studio (allow it). You check the title, author and year, and the page is saved as a source with your highlight quoted word for word.
 
-Home also shows **themes**, the ideas you keep coming back to, and once a week a short **look back** at your week.
+**Overview** (the button under Home) shows **themes**, the ideas you keep coming back to, and once a week a short **look back** at your week.
 
 ## Write from your ideas
 
-**Draft from ideas** turns a set of your ideas into an outline, then a first draft. Start from a theme on Home (**Draft from these**), from a search, from a canvas, or from the command palette (`Cmd/Ctrl+P`, then *Draft from ideas*). The AI suggests headings and an order, which you can change; in the first draft it only writes short linking paragraphs, and your ideas appear as quotes in your exact words, each checked against the original. Save the draft as a note, or export it as Markdown or PDF. It needs AI set up (below); without AI you still get an outline in date order.
+**Draft from ideas** turns a set of your drops into an outline, then a first draft. Start from a theme on Overview (**Draft from these**), from a search, from a canvas, or from the command palette (`Cmd/Ctrl+P`, then *Draft from ideas*). The AI suggests headings and an order, which you can change; in the first draft it only writes short linking paragraphs, and your ideas appear as quotes in your exact words, each checked against the original. Save the draft as a note, or export it as Markdown or PDF. It needs AI set up (below); without AI you still get an outline in date order.
 
-Want to try something experimental? **Settings → General → Labs → Tensions** looks for pairs of your notes that may disagree. Before it starts it tells you how many pairs it will check and what that costs.
+Want to try something experimental? **Settings → Labs → Tensions** looks for pairs of your notes that may disagree. Before it starts it tells you how many pairs it will check and what that costs.
 
 ## Using AI (optional)
 
@@ -84,10 +84,10 @@ The app works without any AI. To use the AI features, open **Settings → AI set
   ```
   Then run `claude` once, sign in in the browser, and click **Re-check** in Settings.
 - **An Anthropic API key** — paste your own key in Settings and click **Test the key**. Usage is billed to your API account.
-- **Offline, with no account** — install [Ollama](https://ollama.com), then use **Settings → Local model** to download a model with one click.
+- **Offline, with no account** — install [Ollama](https://ollama.com), then use **Settings → AI setup → Local model** to download a model with one click.
 
 Everything stays on your computer except what you send to Claude when you use those features.
 
 ## Updates
 
-The app tells you when a new version is out (you can turn this off in Settings → General). New versions appear on the [releases page](https://github.com/lostobserver/thought-drop-releases/releases). Download the new installer and install it over the old one; your notes and settings are kept.
+The app tells you when a new version is out (you can turn this off in Settings → Updates). New versions appear on the [releases page](https://github.com/lostobserver/thought-drop-releases/releases). Download the new installer and install it over the old one; your notes and settings are kept.
